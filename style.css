@@ -1,0 +1,197 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* COLORS */
+:root {
+    --blue: #3f5cff;
+    --gray: #777;
+    --light-bg: #f3f3f3;
+}
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 70px;
+}
+
+.logo {
+    color: var(--blue);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 28px;
+}
+
+.menu li {
+    color: var(--blue);
+    cursor: pointer;
+    position: relative;
+    font-size: 14px;
+}
+
+.menu li::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: var(--blue);
+    bottom: -6px;
+    left: 0;
+    transition: 0.3s;
+}
+
+.menu li:hover::after,
+.menu .active::after {
+    width: 100%;
+}
+
+/* MAIN LAYOUT */
+
+.container {
+    display: flex;
+    height: calc(100vh - 70px);
+}
+
+/* LEFT */
+
+.left {
+    width: 50%;
+    padding: 60px 80px;
+}
+
+.left h1 {
+    color: var(--blue);
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: gray;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+/* FORM */
+
+form label {
+    font-size: 13px;
+    color: #555;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0 16px;
+    border: 1px solid #ddd;
+    transition: 0.3s;
+}
+
+form input:focus {
+    border-color: var(--blue);
+    outline: none;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+}
+
+/* checkbox + text inline */
+.options label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.options input[type="checkbox"] {
+    margin: 0;
+}
+
+
+/* BUTTONS */
+
+.buttons {
+    margin-top: 22px;
+}
+
+.login {
+    background: var(--blue);
+    color: white;
+    padding: 10px 26px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login:hover {
+    background: #2f49e2;
+}
+
+.signup {
+    background: transparent;
+    color: var(--blue);
+    border: 1px solid var(--blue);
+    padding: 10px 26px;
+    margin-left: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.signup:hover {
+    background: var(--blue);
+    color: white;
+}
+
+/* SOCIAL */
+
+.social-text {
+    margin-top: 26px;
+    font-size: 13px;
+}
+
+.social {
+    margin-top: 10px;
+}
+
+.social a {
+    margin-right: 20px;
+    text-decoration: none;
+    font-size: 13px;
+    color: var(--blue);
+}
+
+.social a:hover {
+    text-decoration: underline;
+}
+
+/* RIGHT */
+
+.right {
+    width: 50%;
+    background: var(--light-bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.right img {
+    width: 65%;
+}
